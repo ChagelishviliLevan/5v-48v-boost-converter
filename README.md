@@ -4,6 +4,10 @@ A KiCad implementation of a DC boost converter for a 48 V phantom-power rail. Th
 
 > **Design status.** The feedback divider targets approximately 50 V, while the MC34063AP’s internal switch has a 40 V absolute maximum. The switching stage needs review before this revision is built or powered. [MC34063A datasheet, maximum ratings](https://www.onsemi.com/download/data-sheet/pdf/mc34063a-d.pdf#page=2)
 
+## 3D view
+
+![KiCad 3D Viewer screenshot of the assembled 5 V to 48 V boost converter PCB](https://github.com/user-attachments/assets/bdaad620-7d36-43b4-8229-adaf3b3d23ad)
+
 ## PCB layout
 
 ![KiCad PCB layout for the 5 V to 48 V boost converter](https://github.com/user-attachments/assets/5e4f0793-5276-4be9-a3d2-1bbd2ec5616d)
